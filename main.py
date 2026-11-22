@@ -23,23 +23,39 @@ with open(filename, "r") as file:
 
 
 #assuming 1 is true / the desired class
+true_positive = 0
 
+false_positve = 0
 
-#get predicted list
+false_negative = 0
 
-#get actual list
+true_negative = 0
+
 
 #iterate through each pairing of entries
-
+for i in range(len(predicted)):
 
     #count TP
+    if( (predicted[i] == 1) and (actual[i] == 1) ):
+
+        true_positive += 1
 
     #count FP
+    if( (predicted[i] == 1) and (actual[i] == 0) ):
+
+        false_positve += 1
 
     #count FN
+    if( (predicted[i] == 0) and (actual[i] == 1) ):
+        
+        false_negative += 1
 
     #count TN
+    if( (predicted[i] == 0) and (actual[i] == 0) ):
+            
+        true_negative += 1
 
+    
 
 #Calcualte recall
 
