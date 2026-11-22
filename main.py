@@ -58,13 +58,24 @@ for i in range(len(predicted)):
     
 
 #Calcualte recall
+recall = (true_positive / (true_positive + false_negative))
 
-
-#calcualte precison
-
+#calcualte precision
+precision = (true_positive / (true_positive + false_positve))
 
 #calcuate F1
-
-
+f1 = ( (2*precision*recall) / (precision + recall))
 
 #calcuate accuracy
+accuracy = ((true_positive + true_negative) / (true_positive + true_negative + false_positve + false_negative))
+
+
+#display results
+print("Recall: ", recall)
+
+print("Precision: ", precision)
+
+print("F1: ", f1)
+
+print("Accuracy: ", accuracy)
+
