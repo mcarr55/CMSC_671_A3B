@@ -58,7 +58,7 @@ for i in range(len(predicted)):
 
 #print label metrics
 
-print("True Positive: ", true_negative)
+print("True Positive: ", true_positive)
 print("False Positive: ", false_positve)
 print("False Negative: ", false_negative)
 print("True Negative: ", true_negative)
