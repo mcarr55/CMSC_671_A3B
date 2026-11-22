@@ -55,6 +55,14 @@ for i in range(len(predicted)):
             
         true_negative += 1
 
+
+#print label metrics
+
+print("True Positive: ", true_negative)
+print("False Positive: ", false_positve)
+print("False Negative: ", false_negative)
+print("True Negative: ", true_negative)
+print("")
     
 
 #Calcualte recall
